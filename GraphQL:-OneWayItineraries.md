@@ -6,7 +6,6 @@ curl --location 'https://api.skypicker.com/umbrella/v2/graphql?featureName=Searc
 --header 'accept: */*' \
 --header 'cache-control: no-cache' \
 --header 'content-type: application/json' \
---header 'dnt: 1' \
 --header 'origin: https://www.kiwi.com' \
 --header 'pragma: no-cache' \
 --header 'referer: https://www.kiwi.com/' \
