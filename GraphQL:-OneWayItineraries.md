@@ -9,7 +9,6 @@ curl --location 'https://api.skypicker.com/umbrella/v2/graphql?featureName=Searc
 --header 'origin: https://www.kiwi.com' \
 --header 'pragma: no-cache' \
 --header 'referer: https://www.kiwi.com/' \
---header 'sec-fetch-dest: empty' \
 --header 'sec-fetch-mode: cors' \
 --header 'sec-fetch-site: cross-site' \
 --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36' \
