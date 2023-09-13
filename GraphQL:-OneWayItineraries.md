@@ -4,18 +4,12 @@ GraphQL query to fetch all flights from Edinburgh City to Bratislava & Belfast b
 curl --location 'https://api.skypicker.com/umbrella/v2/graphql?featureName=SearchOneWayItinerariesQuery' \
 --header 'authority: api.skypicker.com' \
 --header 'accept: */*' \
---header 'accept-language: en-US,en;q=0.9,sk;q=0.8,cs;q=0.7' \
 --header 'cache-control: no-cache' \
 --header 'content-type: application/json' \
 --header 'dnt: 1' \
---header 'kw-skypicker-visitor-uniqid: 6a37f8ee-fefa-4f85-9418-186da0cd55d8' \
---header 'kw-umbrella-token: e865d2bf760d9789394ee5ce2960128a6720ac47264e90af1d0c831f1668f1f2' \
 --header 'origin: https://www.kiwi.com' \
 --header 'pragma: no-cache' \
 --header 'referer: https://www.kiwi.com/' \
---header 'sec-ch-ua: "Chromium";v="116", "Not)A;Brand";v="24", "Google Chrome";v="116"' \
---header 'sec-ch-ua-mobile: ?0' \
---header 'sec-ch-ua-platform: "macOS"' \
 --header 'sec-fetch-dest: empty' \
 --header 'sec-fetch-mode: cors' \
 --header 'sec-fetch-site: cross-site' \
